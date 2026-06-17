@@ -1,0 +1,37 @@
+[
+  {
+    "id": "telemetry-01",
+    "name": "Smart Inverter Refrigerator",
+    "category": "Kitchen",
+    "powerRating": 180,
+    "hoursUsed": 24
+  },
+  {
+    "id": "telemetry-02",
+    "name": "High-Efficiency HVAC System",
+    "category": "Living Room",
+    "powerRating": 2200,
+    "hoursUsed": 6.5
+  },
+  {
+    "id": "telemetry-03",
+    "name": "Front-Load Steam Washer",
+    "category": "Laundry",
+    "powerRating": 850,
+    "hoursUsed": 1.5
+  },
+  {
+    "id": "telemetry-04",
+    "name": "AI Rendering Desktop Server",
+    "category": "Office",
+    "powerRating": 650,
+    "hoursUsed": 8
+  },
+  {
+    "id": "telemetry-05",
+    "name": "LED Smart Lighting Array",
+    "category": "Other",
+    "powerRating": 120,
+    "hoursUsed": 5
+  }
+]
