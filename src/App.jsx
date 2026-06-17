@@ -1,5 +1,5 @@
 import React, { Suspense, lazy } from 'react';
-import { BrowserRouter as Router, Routes, Route, Link, useLocation } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route, Link, useLocation } from 'react-router-dom';
 import { useEnergy } from './context/EnergyContext';
 import ErrorBoundary from './ErrorBoundary';
 import ProtectedRoute from './routes/ProtectedRoute';
@@ -13,7 +13,6 @@ import DailyReport from './pages/DailyReport';
 import MonthlyReport from './pages/MonthlyReport';
 
 const Reports = lazy(() => import('./pages/Reports'));
-
 // Internal helper to handle cleaner look navigation items highlights
 function NavLinkHelper({ to, children }) {
   const location = useLocation();
